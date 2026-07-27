@@ -1,0 +1,9 @@
+nodes/
+test/
+dist-test/
+.eslintrc.js
+.eslintrc.prepublish.js
+.prettierrc
+gulpfile.js
+tsconfig.json
+tsconfig.test.json

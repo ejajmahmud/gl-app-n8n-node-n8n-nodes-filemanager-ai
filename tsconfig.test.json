@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "dist-test",
+    "rootDir": ".",
+    "lib": ["ES2020"],
+    "target": "ES2020",
+    "types": ["node"]
+  },
+  "include": [
+    "nodes/**/*",
+    "index.ts",
+    "test/**/*"
+  ]
+}
